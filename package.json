@@ -3,13 +3,10 @@
   "version": "1.0.0",
   "description": "",
   "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
   "keywords": [],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/lillooch/Bibidoo-Slack-welcoming-bot.git"
@@ -18,16 +15,16 @@
     "url": "https://github.com/lillooch/Bibidoo-Slack-welcoming-bot/issues"
   },
   "homepage": "https://github.com/lillooch/Bibidoo-Slack-welcoming-bot#readme",
-  "dependencies": {
-    "@slack/bolt": "^5.2.1",
-    "dotenv": "^18.0.10"
-  },
   "scripts": {
     "build": "tsc",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "start": "node dist/index.js",
     "dev": "tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@slack/bolt": "^5.2.1",
+    "dotenv": "^18.0.10"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
@@ -38,6 +35,5 @@
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.76.0"
-  },
-"type": "module"
+  }
 }
