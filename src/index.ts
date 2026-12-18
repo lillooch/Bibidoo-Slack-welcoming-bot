@@ -11,9 +11,20 @@ const app = new App({
 (async () => {
     app.event('member_joined_channel', async ({ event, say }) => {
         if (event.channel === process.env.CHANNEL_ID) {
-            await say(`<@${event.user}>`)
+            await say(`Welcome<@${event.user}>, they just joined the channel!`)
         }
     })
+
+    app.message("😊", async ({ message, say }) => {
+        if (message.subtype !== undefined) return;
+        await say ("😊")
+    });
+
+    app.command('/echo', async ({ command, ack, respond }) => {
+        await ack();
+        await respond(`${command.text}`);
+        await respond(command.text || "You didn't provide any text to echo.");
+    });
 
     await app.start(process.env.PORT || 3000);
 
