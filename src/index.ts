@@ -22,8 +22,10 @@ const app = new App({
 
     app.command('/echo', async ({ command, ack, respond }) => {
         await ack();
-        await respond(`${command.text}`);
-        await respond(command.text || "You didn't provide any text to echo.");
+        await respond({
+           response_type: 'in_channel',
+           text: command.text || "You didn't provide any text to echo.",
+        });
     });
 
     await app.start(process.env.PORT || 3000);
