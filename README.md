@@ -1,0 +1,2 @@
+# Bibidoo Slack welcoming bot
+
