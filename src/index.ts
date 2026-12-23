@@ -15,7 +15,7 @@ const app = new App({
         }
     })
 
-    app.message("😊", async ({ message, say }) => {
+    app.message((:blush:|😊)/, async ({ message, say }) => {
         if (message.subtype !== undefined) return;
         await say ("😊")
     });
