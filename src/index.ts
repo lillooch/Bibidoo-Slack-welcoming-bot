@@ -15,12 +15,12 @@ const app = new App({
         }
     })
 
-    app.message((:blush:|😊)/, async ({ message, say }) => {
+    app.message(/(:blush:|😊)/, async ({ message, say }) => {
         if (message.subtype !== undefined) return;
         await say ("😊")
     });
 
-    app.command('/echo', async ({ command, ack, respond }) => {
+    app.command('/bibi-echo', async ({ command, ack, respond }) => {
         await ack();
         await respond({
            response_type: 'in_channel',
